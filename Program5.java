@@ -1,0 +1,28 @@
+import java.util.Scanner;
+
+class Program5
+{
+    public static void main(String A [])
+    {
+        Scanner scanner = null;
+        String sName = null;
+        int iAge = 0;
+        float fMarks = 0.0f;   
+
+        scanner  = new Scanner(System.in);
+
+
+        System.out.println("Enter Your Name :");
+        sName = scanner.next(); //exception
+
+       System.out.println("Enter Your Age:");
+       iAge = scanner.nextInt();
+
+       System.out.println("Enter Your Marks :");
+       fMarks = scanner.nextFloat();
+
+        System.out.println("welcome "  +sName);
+        System.out.println("Your Age"  + iAge);
+        System.out.println("Your Marks "  +fMarks);
+    }
+}
